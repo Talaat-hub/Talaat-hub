@@ -6,27 +6,28 @@
 
 ### About
 
-Oracle Fusion Technical Consultant with 3+ years of experience across the Oracle ecosystem, delivering integrations, extensions, and automation for Oracle Fusion Cloud applications. Experienced in building and testing reliable technical solutions from design through deployment and support.
+# Oracle NetSuite Developer | Exploring Oracle Fusion Cloud
 
-Hands-on experience with REST and SOAP web services, Oracle Integration Cloud (OIC), Visual Builder, APEX, and reporting using OTBI and BI Publisher, backed by strong SQL, PL/SQL, and JavaScript fundamentals. An earlier NetSuite development background (SuiteScript, RESTlets) adds a disciplined, test-driven approach to every solution.
+I am an Oracle ecosystem developer with **2.5 years of hands-on professional experience in Oracle NetSuite**, focused on developing, customizing, and supporting business solutions that improve operational efficiency and automate business processes.
 
-Certified in Oracle Fusion AI Agent Studio, Agentic AI, OCI Foundations, OCI AI Foundations, and Oracle AI Database, and passionate about using AI agents to enhance Oracle Fusion business processes and user productivity.
+My practical experience includes SuiteScript 2.1, Suitelets, User Event Scripts, Client Scripts, RESTlets, REST integrations, and Advanced PDF/HTML templates. I have worked on customizations, integrations, debugging, and enhancements within live NetSuite environments, with an emphasis on writing maintainable code and delivering reliable solutions.
 
-Core Expertise
+Alongside my NetSuite experience, I have a **previous formal Oracle training background**, which provided a foundation in Oracle technologies and enterprise application development. I am now interested in expanding my professional experience into **Oracle Fusion Cloud**, building on my existing Oracle ecosystem knowledge and transferable development skills.
 
-• Oracle Fusion Cloud Technical Implementation & Support
+I am particularly interested in Oracle Fusion technical development, integrations, automation, reporting, and emerging AI capabilities within enterprise applications.
 
-• Integrations: OIC, REST/SOAP Web Services
+## Core Expertise
 
-• OTBI, BI Publisher, SQL & PL/SQL
+- **Oracle NetSuite Development:** SuiteScript 2.1, Suitelets, User Events, Client Scripts, RESTlets
+- **Integrations:** REST APIs, web services, OAuth 2.0
+- **Customization:** Advanced PDF/HTML Templates, FreeMarker, business process automation
+- **Development Practices:** Debugging, testing, documentation, and maintainable code
+- **Database & Programming:** SQL, JavaScript, Java
+- **Oracle Technologies:** Previous formal Oracle training and an interest in Oracle Fusion Cloud development
 
-• Oracle AI Agent Studio & Agentic AI
+I am passionate about building practical, reliable enterprise solutions and continuously expanding my technical expertise across the Oracle ecosystem. I welcome opportunities to contribute my NetSuite experience while growing into Oracle Fusion Cloud development.
 
-• Oracle Cloud Infrastructure (OCI) & Oracle AI Database
-
-I'm passionate about building tested, scalable Oracle solutions and embracing the emerging technologies shaping the future of ERP.
-
-#OracleFusion #OracleCloud #OracleFusionCloud #OracleERP #OracleTechnicalConsultant #OracleIntegrationCloud #OIC #OracleVisualBuilder #OracleAPEX #OTBI #BIPublisher #RESTAPI #SOAP #SQL #PLSQL #OracleAIAgentStudio #AgenticAI #AIAgents #OCI #OracleCloudInfrastructure #ERPConsultant #DigitalTransformation
+#Oracle #OracleNetSuite #NetSuiteDeveloper #SuiteScript #SuiteCloud #OracleFusion #OracleFusionCloud #OracleERP #RESTAPI #JavaScript #SQL #ERPDevelopment #EnterpriseApplications
 
 ---
 

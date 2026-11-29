@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8A85FF&center=true&vCenter=true&width=750&lines=Oracle+ERP+Technical+Consultant;Oracle+APEX+%7C+Fusion+%7C+Integrations;Automating+Oracle+ERP+Processes;Skilled Oracle Netsuite Technical Consultant" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8A85FF&center=true&vCenter=true&width=750&lines=Oracle+ERP+Technical+Consultant;Oracle+APEX+%7C+Fusion+%7C+Integrations;Automating+Oracle+ERP+Processes;Skilled+Oracle+Netsuite+Technical+Consultant" alt="Typing SVG" />
 </p>
 
 ---
